@@ -1,0 +1,502 @@
+[
+  {
+    "handle": "OpenAI",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "AnthropicAI",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "GoogleDeepMind",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "xAI",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "MistralAI",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "deepseek_ai",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "Alibaba_Qwen",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "Kimi_Moonshot",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "huggingface",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "sama",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "demishassabis",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "DarioAmodei",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "karpathy",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "ylecun",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "DrJimFan",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "emollick",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "simonw",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "swyx",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "fchollet",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "rowancheung",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "bindureddy",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "OfficialLoganK",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "alexalbert__",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "gdb",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "JeffDean",
+    "category": "AI一手资讯",
+    "weight": 1.2
+  },
+  {
+    "handle": "github",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "vercel",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "supabase",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "cursor_ai",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "zeddotdev",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "ollama",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "LangChainAI",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "llama_index",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "vllm_project",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "ggerganov",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "shadcn",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "rauchg",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "leeerob",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "nutlope",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "mattpocockuk",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "mckaywrigley",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "theo",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "addyosmani",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "steipete",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "amasad",
+    "category": "潜力开源项目",
+    "weight": 1.1
+  },
+  {
+    "handle": "levelsio",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "marc_louvion",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "dannypostmaa",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "tibo_maker",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "gregisenberg",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "yongfook",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "arvidkahl",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "tdinh_me",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "jackfriks",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "patwalls",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "StarterStory",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "IndieHackers",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "ProductHunt",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "chrismessina",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "robwalling",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "dharmesh",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "csallen",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "shl",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "jason",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "paulg",
+    "category": "海外赚钱机会",
+    "weight": 1.2
+  },
+  {
+    "handle": "Cloudflare",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "CloudflareDev",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "OpenRouterAI",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "GroqInc",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "togethercompute",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "Replicate",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "modal_labs",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "firecrawl_dev",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "perplexity_ai",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "linear",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "raycastapp",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "n8n_io",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "dify_ai",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "railway",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "resend",
+    "category": "免费福利与API",
+    "weight": 1.1
+  },
+  {
+    "handle": "dotey",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "op7418",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "oran_ge",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "vista8",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "frxiaobei",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "ruanyf",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "waylybaye",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "idoubicc",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "turingou",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "lijigang_com",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "xicilion",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "bcherny",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "dan_abramov",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "GergelyOrosz",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "alexxubyte",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "naval",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "dickiebush",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "nicolascole77",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "thedankoe",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  },
+  {
+    "handle": "SahilBloom",
+    "category": "小号爆款与情报",
+    "weight": 1.0
+  }
+]
